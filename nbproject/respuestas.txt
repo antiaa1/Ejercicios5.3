@@ -1,0 +1,3 @@
+a.    ¿Cuántas ramas hay? 3 (main, master y ramaPaco)
+b.    ¿Cuál es la rama principal? main
+c.    ¿Cuál es la rama más evolucionada, es decir, la que tiene más commits realizados y más recientes? main
