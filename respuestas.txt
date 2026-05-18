@@ -1,0 +1,6 @@
+a.    ¿Cuántas ramas hay? 3 (master, main y ramaPaco)
+b.    ¿Cuál es la rama principal? main
+c.    ¿Cuál es la rama más evolucionada, es decir, la que tiene más commits realizados y más recientes? main
+d.    ¿Qué había en la línea 25 de la clase Entornos3T2 cuando se guardó la revisión llamada “versión final”?
+Había esto: String[] listadoPakemon = {"Staryu", "Mew", "Pikachu", "Charmander", "Lapras", "Gyarados"};
+e. Daría error, nos da la opción de quedarnos con una de ellas o modificarla
